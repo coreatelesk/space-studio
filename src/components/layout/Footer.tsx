@@ -19,10 +19,10 @@ const CONCEPT_LINKS = [
 
 export function Footer() {
   return (
-    <footer className="border-t border-forest bg-botanical pt-16 pb-24 text-chalk sm:pt-20 sm:pb-16">
-      <Container>
-        <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
-          <div className="lg:col-span-4">
+    <footer className="border-t border-forest bg-botanical pt-16 pb-[calc(5rem+env(safe-area-inset-bottom))] text-chalk sm:pt-20 sm:pb-16">
+      <Container className="max-w-[1440px]">
+        <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-12 lg:gap-12">
+          <div className="sm:col-span-2 lg:col-span-4">
             <Link
               href="/"
               aria-label="The Space Studio home"
@@ -41,7 +41,7 @@ export function Footer() {
                 The Space Studio
               </span>
             </Link>
-            <p className="mt-4 max-w-sm text-sm leading-relaxed text-sage/85">
+            <p className="mt-4 max-w-sm text-[15px] leading-relaxed text-sage/85 sm:text-sm">
               {STUDIO_CONFIG.tagline} Interior architecture, residential spaces,
               commercial environments, and bespoke styling.
             </p>
@@ -56,7 +56,7 @@ export function Footer() {
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="text-xs uppercase tracking-[0.18em] text-chalk/80 transition-colors hover:text-moss"
+                    className="inline-block py-0.5 text-[13px] uppercase tracking-[0.18em] text-chalk/85 transition-colors hover:text-moss sm:text-xs"
                   >
                     {item.label}
                   </Link>
@@ -74,7 +74,7 @@ export function Footer() {
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="text-xs uppercase tracking-[0.16em] text-chalk/80 transition-colors hover:text-moss"
+                    className="inline-block py-0.5 text-[13px] uppercase tracking-[0.16em] text-chalk/85 transition-colors hover:text-moss sm:text-xs"
                   >
                     {item.label}
                   </Link>
@@ -83,11 +83,11 @@ export function Footer() {
             </ul>
           </div>
 
-          <div className="lg:col-span-3">
+          <div className="sm:col-span-2 lg:col-span-3">
             <p className="text-[10px] font-medium uppercase tracking-[0.24em] text-moss">
               Enquiries
             </p>
-            <ul className="mt-4 space-y-2.5 text-xs leading-relaxed text-chalk/85">
+            <ul className="mt-4 space-y-2.5 text-[13px] leading-relaxed text-chalk/85 sm:text-xs">
               <li>
                 <a
                   href={`mailto:${STUDIO_CONFIG.emailPlaceholder}`}

@@ -310,24 +310,24 @@ export function Projects() {
     <Section
       id="projects"
       tone="chalk"
-      className="flex min-h-[85vh] flex-col justify-center py-24 sm:py-32 lg:py-40"
+      className="flex min-h-[85svh] flex-col justify-center py-20 sm:py-28 lg:py-36"
     >
       <div ref={sectionRef}>
         <Container className="max-w-[1440px]">
           {/* Section Tagline, Header & Intro */}
           <div className="max-w-2xl">
-            <p className="text-[10px] font-medium uppercase tracking-[0.26em] text-[#173F32] sm:text-[11px]">
+            <p className="text-[10.5px] font-medium uppercase tracking-[0.26em] text-[#173F32] sm:text-[11px]">
               OUR CREATIONS
             </p>
             <h2
               data-projects-intro-heading
-              className="mt-1.5 font-serif text-[1.4rem] leading-[1.15] font-normal tracking-[-0.015em] text-[#252724] sm:mt-3 sm:text-3xl md:text-4xl lg:text-5xl"
+              className="mt-2.5 font-serif text-[clamp(1.875rem,4.2vw,3rem)] leading-[1.12] font-normal tracking-[-0.015em] text-balance text-[#252724] sm:mt-3"
             >
               Curated Piece of Work
             </h2>
             <p
               data-projects-intro-desc
-              className="mt-2 text-[13px] leading-relaxed text-[#252724]/75 sm:mt-4 sm:text-base"
+              className="mt-3 text-[clamp(0.9375rem,1.4vw,1rem)] leading-relaxed text-[#252724]/75 sm:mt-4"
             >
               Every space has its own character, shaped by thoughtful design.
             </p>
@@ -431,13 +431,13 @@ export function Projects() {
                         />
                       </div>
 
-                      <div className="mt-3.5 grid grid-cols-3 items-center gap-2 text-[11px] font-medium uppercase tracking-[0.14em] text-[#252724]/75">
+                      <div className="mt-4 grid grid-cols-3 items-center gap-2 text-[11px] font-medium uppercase tracking-[0.14em] text-[#252724]/75">
                         <span className="text-left">{project.city}</span>
                         <span className="text-center">{project.year}</span>
                         <span className="text-right">{project.area}</span>
                       </div>
 
-                      <h3 className="mt-2.5 font-serif text-2xl leading-snug font-normal text-[#252724]">
+                      <h3 className="mt-2.5 font-serif text-[clamp(1.375rem,2.4vw,1.625rem)] leading-snug font-normal text-[#252724]">
                         {project.title}
                       </h3>
                     </Link>

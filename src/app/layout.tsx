@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Inter, Playfair_Display } from "next/font/google";
 import "./globals.css";
 
@@ -37,6 +37,12 @@ export const metadata: Metadata = {
     shortcut: [{ url: "/assets/favicondemo.png", type: "image/png" }],
     apple: [{ url: "/assets/favicondemo.png", type: "image/png" }],
   },
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
 };
 
 export default function RootLayout({

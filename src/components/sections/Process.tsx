@@ -202,15 +202,15 @@ export function Process() {
         <Container className="max-w-[1440px]">
           {/* Section Header */}
           <div className="max-w-2xl text-left">
-            <p className="mb-4 text-[11px] font-medium uppercase tracking-[0.26em] text-moss">
+            <p className="mb-4 text-[10.5px] font-medium uppercase tracking-[0.26em] text-moss sm:text-[11px]">
               OUR PROCESS
             </p>
-            <h2 className="font-serif text-3xl leading-[1.12] font-normal tracking-[-0.015em] text-white sm:text-4xl lg:text-5xl">
+            <h2 className="font-serif text-[clamp(1.875rem,4.2vw,3rem)] leading-[1.12] font-normal tracking-[-0.015em] text-balance text-white">
               Thoughtful Process,
               <br />
               Seamless Journey
             </h2>
-            <p className="mt-5 text-sm leading-relaxed text-sage sm:text-base">
+            <p className="mt-4 text-[clamp(0.9375rem,1.4vw,1rem)] leading-relaxed text-sage sm:mt-5">
               Every project moves through four considered stages, ensuring
               clarity, creativity and care from the first conversation to the
               final handover.
@@ -348,7 +348,7 @@ export function Process() {
           </div>
 
           <Container className="mt-8 max-w-[1440px]">
-            <div className="relative min-h-[168px] sm:min-h-[150px]">
+            <div className="relative min-h-[180px] sm:min-h-[160px]">
               {PROCESS_STEPS.map((step, idx) => {
                 const isActive = idx === activeIndex;
                 return (
@@ -367,13 +367,13 @@ export function Process() {
                         : "pointer-events-none absolute inset-0 z-0 opacity-0",
                     )}
                   >
-                    <h3 className="font-serif text-2xl font-normal text-white sm:text-3xl">
+                    <h3 className="font-serif text-[clamp(1.5rem,3.6vw,1.875rem)] font-normal text-white">
                       {step.title}
                     </h3>
-                    <p className="mt-1.5 text-[10.5px] uppercase tracking-[0.2em] text-moss">
+                    <p className="mt-1.5 text-[11px] uppercase tracking-[0.2em] text-moss">
                       {step.tagline}
                     </p>
-                    <p className="mt-3.5 text-sm leading-relaxed text-chalk/90">
+                    <p className="mt-3.5 text-[15px] leading-relaxed text-chalk/90">
                       {step.description}
                     </p>
                   </article>

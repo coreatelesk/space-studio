@@ -196,19 +196,19 @@ export function Services() {
           <div className="max-w-2xl text-left">
             <p
               data-services-intro
-              className="text-[10px] font-medium uppercase tracking-[0.26em] text-[#173F35] sm:text-[11px]"
+              className="text-[10.5px] font-medium uppercase tracking-[0.26em] text-[#173F35] sm:text-[11px]"
             >
               OUR EXPERTISE
             </p>
             <h2
               data-services-intro
-              className="mt-3 font-serif text-[1.75rem] leading-[1.12] font-normal tracking-[-0.015em] text-[#242A26] sm:text-4xl lg:text-5xl"
+              className="mt-3 font-serif text-[clamp(1.875rem,4.2vw,3rem)] leading-[1.12] font-normal tracking-[-0.015em] text-balance text-[#242A26]"
             >
               Thoughtfully designed. Beautifully lived.
             </h2>
             <p
               data-services-intro
-              className="mt-4 text-sm leading-relaxed text-[#525B55] sm:mt-5 sm:text-base"
+              className="mt-3.5 text-[clamp(0.9375rem,1.4vw,1rem)] leading-relaxed text-[#525B55] sm:mt-5"
             >
               Every space begins with an idea. We bring that idea to life
               through thoughtful planning, considered design and carefully
@@ -217,25 +217,25 @@ export function Services() {
           </div>
 
           {/* Architectural Image + Long Rounded Forest-Green Offset Rectangle */}
-          <div className="relative mt-10 pb-6 sm:mt-14 sm:pb-8 lg:mt-16 lg:pb-10">
+          <div className="relative mt-10 pb-8 sm:mt-14 sm:pb-8 lg:mt-16 lg:pb-10">
             {/* Tall/Long Offset Forest-Green Rounded Backdrop covering image & cards */}
             <div
               aria-hidden="true"
               className="pointer-events-none absolute top-0 right-0 bottom-0 left-[38%] rounded-xl bg-[#173F35] sm:left-[42%] lg:left-[44%]"
             />
 
-            <div className="relative pt-5 pr-5 sm:pt-7 sm:pr-7 lg:pt-9 lg:pr-9">
-              {/* Main Architectural Photograph */}
+            <div className="relative pt-4 pr-4 sm:pt-7 sm:pr-7 lg:pt-9 lg:pr-9">
+              {/* Main Architectural Photograph (16:9 matches natural 1670x942 ratio so complete image is visible) */}
               <div
                 data-services-media
-                className="relative z-10 aspect-[4/3] w-full overflow-hidden rounded-xl bg-[#242A26] md:aspect-[16/9] lg:aspect-[16/8.2]"
+                className="relative z-10 aspect-[16/9] w-full overflow-hidden rounded-xl bg-[#242A26] lg:aspect-[16/8.2]"
               >
                 <Image
                   src="/webpic/service.png"
                   alt="THE SPACE STUDIO architectural interior design composition"
                   fill
                   sizes="(max-width: 768px) 100vw, (max-width: 1440px) 92vw, 1344px"
-                  className="object-cover"
+                  className="h-full w-full object-contain object-center"
                 />
               </div>
             </div>
@@ -277,9 +277,9 @@ export function Services() {
           onKeyDown={handleCarouselKeyDown}
           onTouchStart={handleTouchStart}
           onTouchEnd={handleTouchEnd}
-          className="relative -mt-8 overflow-hidden pt-2 pb-2 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#173F35] md:hidden"
+          className="relative -mt-6 overflow-hidden pt-2 pb-2 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#173F35] md:hidden"
         >
-          <div className="relative z-20 mx-auto h-[268px] w-full max-w-[390px]">
+          <div className="relative z-20 mx-auto min-h-[280px] w-full max-w-[430px]">
             {SERVICES.map((service, idx) => {
               const offset = idx - activeMobileIndex;
               const isActive = offset === 0;
@@ -298,7 +298,7 @@ export function Services() {
                     transitionTimingFunction: "cubic-bezier(0.22, 1, 0.36, 1)",
                   }}
                   className={cn(
-                    "absolute top-0 left-1/2 flex h-[252px] w-[76%] flex-col justify-between rounded-xl bg-white p-6 transition-[transform,opacity,box-shadow] duration-500 motion-reduce:transition-none",
+                    "absolute top-0 left-1/2 flex min-h-[256px] w-[78%] flex-col justify-between rounded-xl bg-white p-6 transition-[transform,opacity,box-shadow] duration-500 motion-reduce:transition-none",
                     isActive
                       ? "z-20 opacity-100 shadow-[0_18px_40px_rgba(23,63,53,0.14)]"
                       : isAdjacent
@@ -309,11 +309,11 @@ export function Services() {
                   <div>
                     <ServiceIcon type={service.icon} />
 
-                    <h3 className="mt-5 font-serif text-[1.35rem] leading-snug font-normal text-[#242A26]">
+                    <h3 className="mt-5 font-serif text-[clamp(1.3125rem,2.4vw,1.5rem)] leading-snug font-normal text-[#242A26]">
                       {service.title}
                     </h3>
 
-                    <p className="mt-2.5 text-[13px] leading-relaxed text-[#525B55]">
+                    <p className="mt-2.5 text-[15px] leading-relaxed text-[#525B55]">
                       {service.description}
                     </p>
                   </div>

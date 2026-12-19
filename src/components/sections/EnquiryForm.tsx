@@ -462,15 +462,15 @@ export function EnquiryForm() {
             {/* Left Column: Introduction */}
             <div data-enquiry-reveal className="lg:col-span-5">
               <div className="max-w-2xl">
-                <p className="mb-4 text-[11px] font-medium uppercase tracking-[0.26em] text-botanical">
+                <p className="mb-4 text-[10.5px] font-medium uppercase tracking-[0.26em] text-botanical sm:text-[11px]">
                   LET&apos;S CONNECT
                 </p>
-                <h2 className="font-serif text-3xl leading-[1.12] font-normal tracking-[-0.015em] text-charcoal sm:text-4xl lg:text-5xl">
+                <h2 className="font-serif text-[clamp(1.875rem,4.2vw,3rem)] leading-[1.12] font-normal tracking-[-0.015em] text-balance text-charcoal">
                   A space worth imagining.
                   <br />
                   A conversation worth starting.
                 </h2>
-                <p className="mt-5 text-sm leading-relaxed text-charcoal-muted sm:text-base">
+                <p className="mt-4 text-[clamp(0.9375rem,1.4vw,1rem)] leading-relaxed text-charcoal-muted sm:mt-5">
                   Tell us what you have in mind. We&apos;d love to understand your
                   vision and explore what&apos;s possible together.
                 </p>
@@ -483,7 +483,7 @@ export function EnquiryForm() {
                 <div
                   ref={stepPanelRef}
                   role="status"
-                  className="-mx-3 rounded-xl bg-botanical px-5 py-8 text-chalk sm:mx-0 sm:p-10"
+                  className="rounded-xl bg-botanical px-5 py-8 text-chalk sm:p-10"
                 >
                   <p className="text-[10px] font-medium uppercase tracking-[0.26em] text-moss">
                     Enquiry Received
@@ -550,7 +550,7 @@ export function EnquiryForm() {
                 <form
                   onSubmit={handleSubmit}
                   noValidate
-                  className="-mx-3 rounded-xl bg-botanical px-5 py-7 text-chalk sm:mx-0 sm:p-10"
+                  className="rounded-xl bg-botanical px-5 py-7 text-chalk sm:p-10"
                 >
                   {/* Honeypot field for spam protection */}
                   <div className="hidden" aria-hidden="true">
@@ -619,7 +619,7 @@ export function EnquiryForm() {
                       })}
                     </div>
 
-                    <h3 className="mt-5 font-serif text-xl font-normal text-white sm:text-2xl">
+                    <h3 className="mt-5 font-serif text-[clamp(1.3125rem,2.5vw,1.5rem)] font-normal text-white">
                       {currentMeta.question}
                     </h3>
                   </div>
@@ -641,7 +641,7 @@ export function EnquiryForm() {
                                 scheduleAutoAdvance(2);
                               }}
                               className={cn(
-                                "flex items-center justify-between rounded-lg border px-4 py-4 text-left text-sm transition-colors duration-200 cursor-pointer",
+                                "flex min-h-[52px] items-center justify-between rounded-lg border px-4 py-3.5 text-left text-[15px] transition-colors duration-200 cursor-pointer sm:text-sm",
                                 selected
                                   ? "border-chalk bg-chalk font-medium text-botanical"
                                   : "border-white/20 bg-white/5 text-chalk hover:border-moss/70 hover:bg-white/10",
@@ -754,7 +754,7 @@ export function EnquiryForm() {
                                 clearError("fullName");
                               }}
                               placeholder="Your full name"
-                              className="mt-2 w-full border-b border-white/25 bg-transparent py-2.5 text-sm text-white placeholder:text-sage/50 focus:border-moss focus:outline-none"
+                              className="mt-2 min-h-[44px] w-full border-b border-white/25 bg-transparent py-2.5 text-base text-white placeholder:text-sage/50 focus:border-moss focus:outline-none sm:text-sm"
                             />
                             {errors.fullName ? (
                               <p className="mt-1.5 text-xs text-moss" role="alert">
@@ -780,7 +780,7 @@ export function EnquiryForm() {
                                 clearError("phone");
                               }}
                               placeholder="+91 98765 43210"
-                              className="mt-2 w-full border-b border-white/25 bg-transparent py-2.5 text-sm text-white placeholder:text-sage/50 focus:border-moss focus:outline-none"
+                              className="mt-2 min-h-[44px] w-full border-b border-white/25 bg-transparent py-2.5 text-base text-white placeholder:text-sage/50 focus:border-moss focus:outline-none sm:text-sm"
                             />
                             {errors.phone ? (
                               <p className="mt-1.5 text-xs text-moss" role="alert">
@@ -806,7 +806,7 @@ export function EnquiryForm() {
                               clearError("email");
                             }}
                             placeholder="name@example.com"
-                            className="mt-2 w-full border-b border-white/25 bg-transparent py-2.5 text-sm text-white placeholder:text-sage/50 focus:border-moss focus:outline-none"
+                            className="mt-2 min-h-[44px] w-full border-b border-white/25 bg-transparent py-2.5 text-base text-white placeholder:text-sage/50 focus:border-moss focus:outline-none sm:text-sm"
                           />
                           {errors.email ? (
                             <p className="mt-1.5 text-xs text-moss" role="alert">

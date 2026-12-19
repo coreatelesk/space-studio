@@ -105,10 +105,9 @@ export function Hero() {
     <section
       id="hero"
       ref={sectionRef}
-      className="relative z-0 h-screen min-h-[620px] w-full"
+      className="relative z-0 flex h-screen h-[100svh] w-full items-end overflow-hidden bg-charcoal"
     >
-      <div className="fixed inset-x-0 top-0 flex h-screen min-h-[620px] w-full items-end overflow-hidden bg-charcoal">
-        {/* Full-screen luxury living-room photograph */}
+      {/* Full-screen luxury living-room photograph constrained to hero */}
       <div className="absolute inset-0">
         <Image
           src="/assets/herobg.png"
@@ -126,7 +125,7 @@ export function Hero() {
               isComplete: true,
             })
           }
-          className="object-cover object-[60%_45%] sm:object-center"
+          className="object-cover object-[62%_42%] sm:object-center"
         />
 
         {/* <FrameSequenceCanvas
@@ -144,20 +143,20 @@ export function Hero() {
       {/* Subtle top-edge gradient solely for transparent navbar legibility */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-0 h-36 bg-gradient-to-b from-charcoal/50 to-transparent"
+        className="pointer-events-none absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-charcoal/50 to-transparent sm:h-36"
       />
 
       {/* Asymmetrical deep forest-green organic wave emerging from bottom-left */}
       <div
         data-hero-shape
-        className="relative z-10 w-[92%] max-w-[360px] sm:w-[70%] sm:max-w-[560px] lg:w-[54%] lg:max-w-[740px] xl:max-w-[800px]"
+        className="relative z-10 w-[94%] max-w-[440px] sm:w-[70%] sm:max-w-[560px] lg:w-[54%] lg:max-w-[740px] xl:max-w-[800px]"
       >
         {/* Mobile organic wave */}
         <svg
           viewBox="0 0 540 420"
           preserveAspectRatio="none"
           aria-hidden="true"
-          className="pointer-events-none block sm:hidden absolute bottom-0 left-0 h-full w-full"
+          className="pointer-events-none absolute bottom-0 left-0 block h-full w-full sm:hidden"
         >
           <path
             d="M 0 420 L 0 32 C 110 2, 240 22, 365 72 C 445 104, 505 220, 540 420 Z"
@@ -170,7 +169,7 @@ export function Hero() {
           viewBox="0 0 900 480"
           preserveAspectRatio="none"
           aria-hidden="true"
-          className="pointer-events-none hidden sm:block absolute bottom-0 left-0 h-full w-full"
+          className="pointer-events-none absolute bottom-0 left-0 hidden h-full w-full sm:block"
         >
           <path
             d="M 0 480 L 0 18 C 145 -5, 315 10, 480 62 C 625 105, 755 145, 835 275 C 875 345, 895 420, 900 480 Z"
@@ -179,30 +178,29 @@ export function Hero() {
         </svg>
 
         {/* Editorial content comfortably inside the organic shape */}
-        <div className="relative z-10 px-5 pt-11 pb-6 pr-10 sm:px-10 sm:pt-16 sm:pb-10 sm:pr-20 lg:px-14 lg:pt-20 lg:pb-14 lg:pr-28">
+        <div className="relative z-10 px-5 pt-14 pr-12 pb-[calc(1.75rem+env(safe-area-inset-bottom))] sm:px-10 sm:pt-16 sm:pr-20 sm:pb-10 lg:px-14 lg:pt-20 lg:pr-28 lg:pb-14">
           <h1
             data-hero-reveal
-            className="font-serif text-[1.6rem] leading-[1.1] font-normal tracking-[-0.02em] text-chalk sm:text-4xl lg:text-5xl xl:text-[3.5rem]"
+            className="font-serif text-[clamp(2.125rem,5.5vw,3.5rem)] leading-[1.08] font-normal tracking-[-0.02em] text-balance text-chalk"
           >
             Spaces that feel like you.
           </h1>
           <p
             data-hero-reveal
-            className="mt-2.5 max-w-[260px] text-[13px] leading-relaxed text-chalk/85 sm:mt-4 sm:max-w-md sm:text-base lg:text-lg"
+            className="mt-3 max-w-[300px] text-[clamp(0.9375rem,2.4vw,1.125rem)] leading-relaxed text-chalk/85 sm:mt-4 sm:max-w-md"
           >
             Considered from the first line to the final detail.
           </p>
-          <div data-hero-reveal className="mt-5 sm:mt-7">
+          <div data-hero-reveal className="mt-6 sm:mt-7">
             <Button
               href="#projects"
               variant="inverted"
-              className="bg-chalk text-botanical border-chalk px-3.5 py-1.5 text-[9.5px] tracking-[0.16em] hover:bg-moss hover:border-moss hover:text-charcoal sm:px-6 sm:py-3.5 sm:text-xs sm:tracking-[0.2em]"
+              className="bg-chalk text-botanical border-chalk px-5 py-3 text-[11px] tracking-[0.18em] hover:bg-moss hover:border-moss hover:text-charcoal sm:px-6 sm:py-3.5 sm:text-xs sm:tracking-[0.2em]"
             >
               Explore Projects
             </Button>
           </div>
         </div>
-      </div>
       </div>
     </section>
   );

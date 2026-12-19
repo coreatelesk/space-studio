@@ -37,7 +37,7 @@ export function SectionHeader({
       </p>
       <h2
         className={cn(
-          "font-serif text-3xl leading-[1.12] font-normal tracking-[-0.015em] sm:text-4xl lg:text-5xl",
+          "font-serif text-[clamp(1.875rem,4.2vw,3rem)] leading-[1.12] font-normal tracking-[-0.015em] text-balance",
           inverted ? "text-white" : "text-charcoal",
         )}
       >
@@ -46,7 +46,7 @@ export function SectionHeader({
       {subtitle ? (
         <p
           className={cn(
-            "mt-5 text-sm leading-relaxed sm:text-base",
+            "mt-4 text-[clamp(0.9375rem,1.4vw,1rem)] leading-relaxed sm:mt-5",
             inverted ? "text-sage" : "text-charcoal-muted",
           )}
         >

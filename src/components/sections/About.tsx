@@ -437,26 +437,26 @@ export function About() {
       <div className="lg:hidden">
         <div
           ref={mobilePinRef}
-          className="mx-auto flex h-[100dvh] max-w-[1440px] flex-col justify-between px-5 pt-[4.5rem] pb-10 sm:px-8 sm:pt-20 sm:pb-12"
+          className="mx-auto flex min-h-[100svh] max-w-[1440px] flex-col justify-between px-5 pt-24 pb-10 sm:px-8 sm:pt-28 sm:pb-14"
         >
           {/* Mobile Section Intro */}
           <div className="max-w-xl shrink-0 text-left">
-            <p className="text-[10px] font-medium uppercase tracking-[0.26em] text-[#173F32] sm:text-[11px]">
+            <p className="text-[10.5px] font-medium uppercase tracking-[0.26em] text-[#173F32] sm:text-[11px]">
               OUR APPROACH
             </p>
-            <h2 className="mt-1 font-serif text-[1.4rem] leading-[1.15] font-normal tracking-[-0.015em] text-[#252724] sm:mt-2 sm:text-3xl md:text-4xl">
+            <h2 className="mt-2.5 font-serif text-[clamp(1.875rem,4.2vw,2.5rem)] leading-[1.12] font-normal tracking-[-0.015em] text-balance text-[#252724]">
               Architecture that listens before it speaks.
             </h2>
-            <p className="mt-1 text-[12.5px] leading-relaxed text-[#252724]/75 sm:mt-2 sm:text-base">
+            <p className="mt-3 text-[clamp(0.9375rem,1.4vw,1rem)] leading-relaxed text-[#252724]/75">
               Every detail begins with a thoughtful design decision.
             </p>
           </div>
 
-          {/* Horizontal Image Track: Expands into remaining vertical space */}
-          <div className="my-3.5 flex-1 min-h-0 overflow-hidden sm:my-5">
+          {/* Horizontal Image Track: Clean 4:3 architectural frame */}
+          <div className="my-6 overflow-hidden sm:my-8">
             <div
               ref={mobileTrackRef}
-              className="flex h-full will-change-transform"
+              className="flex will-change-transform"
             >
               {APPROACH_STAGES.map((stage, idx) => {
                 const isActive = idx === activeMobileIndex;
@@ -464,7 +464,7 @@ export function About() {
                   <div
                     key={stage.index}
                     className={cn(
-                      "relative h-full w-full shrink-0 overflow-hidden rounded-lg border border-[#D9DFD3]/80 bg-[#F6F4EC] transition-opacity duration-500 ease-out",
+                      "relative aspect-[4/3] w-full shrink-0 overflow-hidden rounded-lg border border-[#D9DFD3]/80 bg-[#F6F4EC] transition-opacity duration-500 ease-out",
                       isActive ? "opacity-100" : "opacity-45",
                     )}
                   >
@@ -486,30 +486,30 @@ export function About() {
             {/* Active Stage Number, Title & Description (only active stage shown) */}
             <div
               ref={mobileTextWrapRef}
-              className="min-h-[78px] border-l-2 border-[#173F32] pl-3.5 sm:min-h-[96px] sm:pl-5"
+              className="min-h-[96px] border-l-2 border-[#173F32] pl-4 sm:min-h-[108px] sm:pl-5"
             >
               <span
                 data-mobile-num
-                className="block text-[10px] font-medium uppercase tracking-[0.24em] text-[#173F32] sm:text-[11px]"
+                className="block text-[10.5px] font-medium uppercase tracking-[0.24em] text-[#173F32] sm:text-[11px]"
               >
                 {activeMobileStage.index}
               </span>
               <h3
                 data-mobile-title
-                className="mt-1 font-serif text-xl leading-snug font-normal text-[#252724] sm:mt-1.5 sm:text-2xl"
+                className="mt-1.5 font-serif text-[clamp(1.3125rem,2.4vw,1.625rem)] leading-snug font-normal text-[#252724]"
               >
                 {renderStageTitle(activeMobileStage.title)}
               </h3>
               <p
                 data-mobile-desc
-                className="mt-1 text-[13px] leading-relaxed text-[#252724]/75 sm:mt-1.5 sm:text-sm"
+                className="mt-1.5 text-[15px] leading-relaxed text-[#252724]/75 sm:text-base"
               >
                 {activeMobileStage.description}
               </p>
             </div>
 
             {/* Minimal Mobile Progress Line */}
-            <div className="mt-3.5 h-px w-full bg-[#D9DFD3] sm:mt-5">
+            <div className="mt-5 h-px w-full bg-[#D9DFD3] sm:mt-6">
               <span
                 className="block h-full w-full origin-left bg-[#173F32] transition-transform duration-500 ease-out"
                 style={{
