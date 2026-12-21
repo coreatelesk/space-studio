@@ -189,26 +189,26 @@ export function Services() {
   };
 
   return (
-    <Section id="services" tone="chalk" className="py-20 sm:py-24 lg:py-32">
+    <Section id="services" tone="chalk">
       <div ref={sectionRef}>
-        <Container className="max-w-[1440px]">
+        <Container>
           {/* Heading Area */}
           <div className="max-w-2xl text-left">
             <p
               data-services-intro
-              className="text-[10.5px] font-medium uppercase tracking-[0.26em] text-[#173F35] sm:text-[11px]"
+              className="text-eyebrow text-[#173F35]"
             >
               OUR EXPERTISE
             </p>
             <h2
               data-services-intro
-              className="mt-3 font-serif text-[clamp(1.875rem,4.2vw,3rem)] leading-[1.12] font-normal tracking-[-0.015em] text-balance text-[#242A26]"
+              className="mt-3 font-serif text-section-title text-[#242A26]"
             >
               Thoughtfully designed. Beautifully lived.
             </h2>
             <p
               data-services-intro
-              className="mt-3.5 text-[clamp(0.9375rem,1.4vw,1rem)] leading-relaxed text-[#525B55] sm:mt-5"
+              className="text-body mt-3.5 max-w-[55ch] text-[#525B55] sm:mt-5"
             >
               Every space begins with an idea. We bring that idea to life
               through thoughtful planning, considered design and carefully
@@ -279,7 +279,7 @@ export function Services() {
           onTouchEnd={handleTouchEnd}
           className="relative -mt-6 overflow-hidden pt-2 pb-2 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#173F35] md:hidden"
         >
-          <div className="relative z-20 mx-auto min-h-[280px] w-full max-w-[430px]">
+          <div className="relative z-20 mx-auto grid w-full max-w-[430px] grid-cols-1 items-stretch [&>*]:col-start-1 [&>*]:row-start-1">
             {SERVICES.map((service, idx) => {
               const offset = idx - activeMobileIndex;
               const isActive = offset === 0;
@@ -294,11 +294,11 @@ export function Services() {
                   onClick={() => !isActive && setActiveMobileIndex(idx)}
                   aria-hidden={!isActive}
                   style={{
-                    transform: `translate3d(calc(-50% + ${translatePercent}%), 0, 0) scale(${scale})`,
+                    transform: `translate3d(${translatePercent}%, 0, 0) scale(${scale})`,
                     transitionTimingFunction: "cubic-bezier(0.22, 1, 0.36, 1)",
                   }}
                   className={cn(
-                    "absolute top-0 left-1/2 flex min-h-[256px] w-[78%] flex-col justify-between rounded-xl bg-white p-6 transition-[transform,opacity,box-shadow] duration-500 motion-reduce:transition-none",
+                    "mx-auto flex w-[78%] flex-col justify-between rounded-[var(--radius-card)] bg-white p-[var(--space-card-pad)] transition-[transform,opacity,box-shadow] duration-500 motion-reduce:transition-none",
                     isActive
                       ? "z-20 opacity-100 shadow-[0_18px_40px_rgba(23,63,53,0.14)]"
                       : isAdjacent
@@ -309,11 +309,11 @@ export function Services() {
                   <div>
                     <ServiceIcon type={service.icon} />
 
-                    <h3 className="mt-5 font-serif text-[clamp(1.3125rem,2.4vw,1.5rem)] leading-snug font-normal text-[#242A26]">
+                    <h3 className="mt-5 font-serif text-card-title text-[#242A26]">
                       {service.title}
                     </h3>
 
-                    <p className="mt-2.5 text-[15px] leading-relaxed text-[#525B55]">
+                    <p className="text-body mt-2.5 text-[#525B55]">
                       {service.description}
                     </p>
                   </div>

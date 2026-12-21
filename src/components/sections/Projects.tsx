@@ -307,27 +307,23 @@ export function Projects() {
   }, []);
 
   return (
-    <Section
-      id="projects"
-      tone="chalk"
-      className="flex min-h-[85svh] flex-col justify-center py-20 sm:py-28 lg:py-36"
-    >
+    <Section id="projects" tone="chalk">
       <div ref={sectionRef}>
-        <Container className="max-w-[1440px]">
+        <Container>
           {/* Section Tagline, Header & Intro */}
           <div className="max-w-2xl">
-            <p className="text-[10.5px] font-medium uppercase tracking-[0.26em] text-[#173F32] sm:text-[11px]">
+            <p className="text-eyebrow text-[#173F32]">
               OUR CREATIONS
             </p>
             <h2
               data-projects-intro-heading
-              className="mt-2.5 font-serif text-[clamp(1.875rem,4.2vw,3rem)] leading-[1.12] font-normal tracking-[-0.015em] text-balance text-[#252724] sm:mt-3"
+              className="mt-2.5 font-serif text-section-title text-[#252724] sm:mt-3"
             >
               Curated Piece of Work
             </h2>
             <p
               data-projects-intro-desc
-              className="mt-3 text-[clamp(0.9375rem,1.4vw,1rem)] leading-relaxed text-[#252724]/75 sm:mt-4"
+              className="text-body mt-3 max-w-[55ch] text-[#252724]/75 sm:mt-4"
             >
               Every space has its own character, shaped by thoughtful design.
             </p>
@@ -437,7 +433,7 @@ export function Projects() {
                         <span className="text-right">{project.area}</span>
                       </div>
 
-                      <h3 className="mt-2.5 font-serif text-[clamp(1.375rem,2.4vw,1.625rem)] leading-snug font-normal text-[#252724]">
+                      <h3 className="mt-2.5 font-serif text-card-title text-[#252724]">
                         {project.title}
                       </h3>
                     </Link>

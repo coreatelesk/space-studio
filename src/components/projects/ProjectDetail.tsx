@@ -157,7 +157,7 @@ export function ProjectDetail({ project, otherProjects }: ProjectDetailProps) {
 
   return (
     <div ref={rootRef} className="bg-[#F6F4EC] text-[#252724]">
-      <Container className="max-w-[1440px] pt-28 pb-20 sm:pt-36 sm:pb-28">
+      <Container className="pt-28 pb-[var(--space-section-y)] sm:pt-36">
         {/* Breadcrumb Navigation */}
         <nav
           aria-label="Breadcrumb"
@@ -189,7 +189,7 @@ export function ProjectDetail({ project, otherProjects }: ProjectDetailProps) {
           <div className="border-b border-[#D9DFD3] pb-5 md:pb-8">
             <h1
               data-detail-hero-title
-              className="font-serif text-[1.65rem] leading-[1.1] font-normal tracking-[-0.02em] text-[#252724] sm:text-4xl lg:text-6xl"
+              className="font-serif text-hero text-[#252724]"
             >
               {project.title}
             </h1>
@@ -219,19 +219,19 @@ export function ProjectDetail({ project, otherProjects }: ProjectDetailProps) {
           className="mt-16 grid grid-cols-1 gap-6 border-b border-[#D9DFD3] pb-16 sm:gap-8 lg:mt-24 lg:grid-cols-12 lg:gap-14 lg:pb-24"
         >
           <div className="lg:col-span-5">
-            <p className="text-[10px] font-medium uppercase tracking-[0.26em] text-[#173F32] sm:text-[11px]">
+            <p className="text-eyebrow text-[#173F32]">
               Project Story
             </p>
-            <h2 className="mt-2 font-serif text-[1.45rem] leading-[1.16] font-normal text-[#252724] sm:mt-3 sm:text-3xl lg:text-4xl">
+            <h2 className="mt-2 font-serif text-section-title text-[#252724] sm:mt-3">
               The Story Behind The Space.
             </h2>
           </div>
 
           <div className="space-y-4 sm:space-y-5 lg:col-span-7">
-            <p className="font-serif text-base leading-relaxed text-[#252724] sm:text-xl lg:text-2xl">
+            <p className="font-serif text-card-title leading-relaxed text-[#252724]">
               {project.summary}
             </p>
-            <p className="text-[13px] leading-relaxed text-[#252724]/75 sm:text-sm lg:text-base">
+            <p className="text-body max-w-[62ch] text-[#252724]/75">
               {project.narrative[0]}
             </p>
           </div>

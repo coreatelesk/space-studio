@@ -105,7 +105,7 @@ export function Hero() {
     <section
       id="hero"
       ref={sectionRef}
-      className="relative z-0 flex h-screen h-[100svh] w-full items-end overflow-hidden bg-charcoal"
+      className="hero-viewport relative z-0 flex w-full items-end justify-start overflow-hidden bg-charcoal"
     >
       {/* Full-screen luxury living-room photograph constrained to hero */}
       <div className="absolute inset-0">
@@ -149,7 +149,7 @@ export function Hero() {
       {/* Asymmetrical deep forest-green organic wave emerging from bottom-left */}
       <div
         data-hero-shape
-        className="relative z-10 w-[94%] max-w-[440px] sm:w-[70%] sm:max-w-[560px] lg:w-[54%] lg:max-w-[740px] xl:max-w-[800px]"
+        className="relative z-10 w-[92%] max-w-[400px] sm:w-[70%] sm:max-w-[560px] lg:w-[56%] lg:max-w-[780px] xl:max-w-[820px]"
       >
         {/* Mobile organic wave */}
         <svg
@@ -178,24 +178,24 @@ export function Hero() {
         </svg>
 
         {/* Editorial content comfortably inside the organic shape */}
-        <div className="relative z-10 px-5 pt-14 pr-12 pb-[calc(1.75rem+env(safe-area-inset-bottom))] sm:px-10 sm:pt-16 sm:pr-20 sm:pb-10 lg:px-14 lg:pt-20 lg:pr-28 lg:pb-14">
+        <div className="relative z-10 px-[var(--gutter-x)] pt-[clamp(2.5rem,5.5vh,3.75rem)] pr-10 pb-[calc(clamp(1.75rem,4vh,2.75rem)+env(safe-area-inset-bottom))] sm:px-10 sm:pt-16 sm:pr-20 sm:pb-10 lg:px-14 lg:pt-20 lg:pr-28 lg:pb-14">
           <h1
             data-hero-reveal
-            className="font-serif text-[clamp(2.125rem,5.5vw,3.5rem)] leading-[1.08] font-normal tracking-[-0.02em] text-balance text-chalk"
+            className="font-serif text-[clamp(2rem,4.8vw+0.35rem,4.75rem)] leading-[1.04] font-normal tracking-[-0.02em] text-balance text-chalk"
           >
             Spaces that feel like you.
           </h1>
           <p
             data-hero-reveal
-            className="mt-3 max-w-[300px] text-[clamp(0.9375rem,2.4vw,1.125rem)] leading-relaxed text-chalk/85 sm:mt-4 sm:max-w-md"
+            className="text-body mt-2.5 max-w-[30ch] text-chalk/85 sm:mt-4 sm:max-w-[44ch]"
           >
             Considered from the first line to the final detail.
           </p>
-          <div data-hero-reveal className="mt-6 sm:mt-7">
+          <div data-hero-reveal className="mt-4 sm:mt-7">
             <Button
               href="#projects"
               variant="inverted"
-              className="bg-chalk text-botanical border-chalk px-5 py-3 text-[11px] tracking-[0.18em] hover:bg-moss hover:border-moss hover:text-charcoal sm:px-6 sm:py-3.5 sm:text-xs sm:tracking-[0.2em]"
+              className="bg-chalk text-botanical border-chalk px-5 py-2.5 tracking-[0.18em] hover:bg-moss hover:border-moss hover:text-charcoal sm:px-6 sm:py-3.5 sm:tracking-[0.2em]"
             >
               Explore Projects
             </Button>

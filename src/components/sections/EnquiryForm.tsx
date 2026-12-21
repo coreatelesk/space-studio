@@ -457,20 +457,20 @@ export function EnquiryForm() {
   return (
     <Section id="contact" tone="chalk">
       <div ref={sectionRef}>
-        <Container className="max-w-[1440px]">
+        <Container>
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
             {/* Left Column: Introduction */}
             <div data-enquiry-reveal className="lg:col-span-5">
               <div className="max-w-2xl">
-                <p className="mb-4 text-[10.5px] font-medium uppercase tracking-[0.26em] text-botanical sm:text-[11px]">
+                <p className="text-eyebrow mb-4 text-botanical">
                   LET&apos;S CONNECT
                 </p>
-                <h2 className="font-serif text-[clamp(1.875rem,4.2vw,3rem)] leading-[1.12] font-normal tracking-[-0.015em] text-balance text-charcoal">
+                <h2 className="font-serif text-section-title text-charcoal">
                   A space worth imagining.
                   <br />
                   A conversation worth starting.
                 </h2>
-                <p className="mt-4 text-[clamp(0.9375rem,1.4vw,1rem)] leading-relaxed text-charcoal-muted sm:mt-5">
+                <p className="text-body mt-4 max-w-[55ch] text-charcoal-muted sm:mt-5">
                   Tell us what you have in mind. We&apos;d love to understand your
                   vision and explore what&apos;s possible together.
                 </p>

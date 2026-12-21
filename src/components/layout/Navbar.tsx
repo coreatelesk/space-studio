@@ -108,7 +108,7 @@ export function Navbar() {
       <Container>
         <nav
           aria-label="Primary Navigation"
-          className="flex h-16 items-center justify-between sm:h-20"
+          className="flex h-20 items-center justify-between sm:h-[5.25rem] lg:h-24"
         >
           <Link
             href="/"
@@ -122,7 +122,7 @@ export function Navbar() {
               height={800}
               preload
               className={cn(
-                "h-12 w-auto object-contain transition-[filter] duration-300 sm:h-13 lg:h-15",
+                "h-16 w-auto object-contain transition-[filter] duration-300 sm:h-16 lg:h-[4.25rem]",
                 !isSolid && "brightness-0 invert",
               )}
             />
@@ -163,7 +163,7 @@ export function Navbar() {
             aria-label={mobileOpen ? "Close menu" : "Open menu"}
             onClick={() => setMobileOpen((prev) => !prev)}
             className={cn(
-              "inline-flex h-9 w-9 items-center justify-center rounded-md border transition-colors lg:hidden",
+              "inline-flex h-12 w-12 items-center justify-center rounded-md border transition-colors lg:hidden",
               isSolid
                 ? "border-sage text-botanical hover:border-botanical"
                 : "border-white/35 text-white hover:border-white",
@@ -171,7 +171,7 @@ export function Navbar() {
           >
             <span className="sr-only">Toggle navigation</span>
             <svg
-              className="h-5 w-5"
+              className="h-7 w-7"
               viewBox="0 0 24 24"
               fill="none"
               stroke="currentColor"
@@ -196,14 +196,14 @@ export function Navbar() {
           mobileOpen ? "max-h-[440px] opacity-100" : "max-h-0 border-t-0 opacity-0",
         )}
       >
-        <Container className="py-6">
-          <ul className="flex flex-col gap-3">
+        <Container className="py-7">
+          <ul className="flex flex-col gap-2">
             {NAV_ITEMS.map((item) => (
               <li key={item.href}>
                 <Link
                   href={item.href}
                   onClick={() => setMobileOpen(false)}
-                  className="block border-b border-sage/70 py-3 text-xs font-medium uppercase tracking-[0.22em] text-charcoal transition-colors hover:text-botanical"
+                  className="block border-b border-sage/70 py-3.5 text-sm font-medium uppercase tracking-[0.2em] text-charcoal transition-colors hover:text-botanical"
                 >
                   {item.label}
                 </Link>
@@ -214,7 +214,7 @@ export function Navbar() {
             <Button
               href="/#contact"
               variant="primary"
-              className="w-full"
+              className="w-full py-4 text-sm tracking-[0.18em]"
               onClick={() => setMobileOpen(false)}
             >
               Free Estimate

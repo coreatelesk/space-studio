@@ -32,8 +32,8 @@ export function Section({
       className={cn(
         TONE_CLASSES[tone],
         compact
-          ? "py-12 sm:py-16 lg:py-20"
-          : "py-16 sm:py-24 lg:py-32",
+          ? "py-[var(--space-section-y-compact)]"
+          : "py-[var(--space-section-y)]",
         className,
       )}
     >

@@ -19,8 +19,8 @@ const CONCEPT_LINKS = [
 
 export function Footer() {
   return (
-    <footer className="border-t border-forest bg-botanical pt-16 pb-[calc(5rem+env(safe-area-inset-bottom))] text-chalk sm:pt-20 sm:pb-16">
-      <Container className="max-w-[1440px]">
+    <footer className="border-t border-forest bg-botanical pt-[var(--space-section-y-compact)] pb-[calc(5rem+env(safe-area-inset-bottom))] text-chalk sm:pb-[var(--space-section-y-compact)]">
+      <Container>
         <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-12 lg:gap-12">
           <div className="sm:col-span-2 lg:col-span-4">
             <Link
@@ -41,7 +41,7 @@ export function Footer() {
                 The Space Studio
               </span>
             </Link>
-            <p className="mt-4 max-w-sm text-[15px] leading-relaxed text-sage/85 sm:text-sm">
+            <p className="text-support mt-4 max-w-sm text-sage/85">
               {STUDIO_CONFIG.tagline} Interior architecture, residential spaces,
               commercial environments, and bespoke styling.
             </p>

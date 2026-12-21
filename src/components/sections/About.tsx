@@ -324,15 +324,15 @@ export function About() {
       {/* ===================== DESKTOP LAYOUT (>= 1024px) ===================== */}
       <div
         ref={desktopPinRef}
-        className="mx-auto hidden h-screen max-w-[1440px] overflow-hidden px-8 pt-20 pb-8 lg:grid lg:grid-cols-12 lg:items-center lg:gap-12 xl:px-14 xl:gap-16"
+        className="mx-auto hidden h-screen max-w-[var(--container-max)] overflow-hidden px-[var(--gutter-x)] pt-20 pb-8 lg:grid lg:grid-cols-12 lg:items-center lg:gap-12 xl:gap-16"
       >
         {/* Left Column (~42% -> 5 of 12 cols) */}
         <div ref={desktopLeftColRef} className="lg:col-span-5 will-change-transform">
           <div className="max-w-lg pb-5">
-            <p className="text-[11px] font-medium uppercase tracking-[0.26em] text-[#173F32]">
+            <p className="text-eyebrow text-[#173F32]">
               OUR APPROACH
             </p>
-            <h2 className="mt-2.5 font-serif text-3xl leading-[1.12] font-normal tracking-[-0.015em] text-[#252724] xl:text-[2.5rem]">
+            <h2 className="mt-2.5 font-serif text-section-title text-[#252724]">
               Architecture that listens before it speaks.
             </h2>
             <p className="mt-2.5 text-sm leading-relaxed text-[#252724]/75">
@@ -437,17 +437,17 @@ export function About() {
       <div className="lg:hidden">
         <div
           ref={mobilePinRef}
-          className="mx-auto flex min-h-[100svh] max-w-[1440px] flex-col justify-between px-5 pt-24 pb-10 sm:px-8 sm:pt-28 sm:pb-14"
+          className="mx-auto flex min-h-[100svh] max-w-[var(--container-max)] flex-col justify-between px-[var(--gutter-x)] pt-24 pb-12 sm:pt-28 sm:pb-16"
         >
           {/* Mobile Section Intro */}
           <div className="max-w-xl shrink-0 text-left">
-            <p className="text-[10.5px] font-medium uppercase tracking-[0.26em] text-[#173F32] sm:text-[11px]">
+            <p className="text-eyebrow text-[#173F32]">
               OUR APPROACH
             </p>
-            <h2 className="mt-2.5 font-serif text-[clamp(1.875rem,4.2vw,2.5rem)] leading-[1.12] font-normal tracking-[-0.015em] text-balance text-[#252724]">
+            <h2 className="mt-2.5 font-serif text-section-title text-[#252724]">
               Architecture that listens before it speaks.
             </h2>
-            <p className="mt-3 text-[clamp(0.9375rem,1.4vw,1rem)] leading-relaxed text-[#252724]/75">
+            <p className="text-body mt-3 max-w-[55ch] text-[#252724]/75">
               Every detail begins with a thoughtful design decision.
             </p>
           </div>
@@ -486,36 +486,26 @@ export function About() {
             {/* Active Stage Number, Title & Description (only active stage shown) */}
             <div
               ref={mobileTextWrapRef}
-              className="min-h-[96px] border-l-2 border-[#173F32] pl-4 sm:min-h-[108px] sm:pl-5"
+              className="border-l-2 border-[#173F32] py-1 pl-4 sm:pl-5"
             >
               <span
                 data-mobile-num
-                className="block text-[10.5px] font-medium uppercase tracking-[0.24em] text-[#173F32] sm:text-[11px]"
+                className="text-eyebrow block text-[#173F32]"
               >
                 {activeMobileStage.index}
               </span>
               <h3
                 data-mobile-title
-                className="mt-1.5 font-serif text-[clamp(1.3125rem,2.4vw,1.625rem)] leading-snug font-normal text-[#252724]"
+                className="mt-1.5 font-serif text-card-title text-[#252724]"
               >
                 {renderStageTitle(activeMobileStage.title)}
               </h3>
               <p
                 data-mobile-desc
-                className="mt-1.5 text-[15px] leading-relaxed text-[#252724]/75 sm:text-base"
+                className="text-body mt-1.5 text-[#252724]/75"
               >
                 {activeMobileStage.description}
               </p>
-            </div>
-
-            {/* Minimal Mobile Progress Line */}
-            <div className="mt-5 h-px w-full bg-[#D9DFD3] sm:mt-6">
-              <span
-                className="block h-full w-full origin-left bg-[#173F32] transition-transform duration-500 ease-out"
-                style={{
-                  transform: `scaleX(${(activeMobileIndex + 1) / APPROACH_STAGES.length})`,
-                }}
-              />
             </div>
           </div>
         </div>

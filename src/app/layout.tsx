@@ -1,19 +1,19 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Playfair_Display } from "next/font/google";
+import { Ancizar_Serif, Manrope } from "next/font/google";
 import "./globals.css";
 
-const playfair = Playfair_Display({
+const ancizarSerif = Ancizar_Serif({
   subsets: ["latin"],
-  variable: "--font-playfair",
-  weight: ["400", "500", "600", "700"],
-  style: ["normal", "italic"],
+  variable: "--font-ancizar-serif",
+  weight: "400",
+  style: ["normal"],
   display: "swap",
 });
 
-const inter = Inter({
+const manrope = Manrope({
   subsets: ["latin"],
-  variable: "--font-inter",
-  weight: ["300", "400", "500", "600"],
+  variable: "--font-manrope",
+  weight: ["400", "500", "600"],
   display: "swap",
 });
 
@@ -51,7 +51,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${playfair.variable} ${inter.variable}`}>
+    <html lang="en" className={`${ancizarSerif.variable} ${manrope.variable}`}>
       <body className="min-h-screen bg-chalk font-sans text-charcoal antialiased">
         {children}
       </body>

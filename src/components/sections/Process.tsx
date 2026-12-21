@@ -199,18 +199,18 @@ export function Process() {
   return (
     <Section id="process" tone="botanical" className="overflow-x-clip">
       <div ref={sectionRef}>
-        <Container className="max-w-[1440px]">
+        <Container>
           {/* Section Header */}
           <div className="max-w-2xl text-left">
-            <p className="mb-4 text-[10.5px] font-medium uppercase tracking-[0.26em] text-moss sm:text-[11px]">
+            <p className="text-eyebrow mb-4 text-moss">
               OUR PROCESS
             </p>
-            <h2 className="font-serif text-[clamp(1.875rem,4.2vw,3rem)] leading-[1.12] font-normal tracking-[-0.015em] text-balance text-white">
+            <h2 className="font-serif text-section-title text-white">
               Thoughtful Process,
               <br />
               Seamless Journey
             </h2>
-            <p className="mt-4 text-[clamp(0.9375rem,1.4vw,1rem)] leading-relaxed text-sage sm:mt-5">
+            <p className="text-body mt-4 max-w-[55ch] text-sage sm:mt-5">
               Every project moves through four considered stages, ensuring
               clarity, creativity and care from the first conversation to the
               final handover.
@@ -226,7 +226,7 @@ export function Process() {
               aria-hidden="true"
               className="pointer-events-none absolute inset-x-0 top-1/2 h-px -translate-y-1/2 bg-white/20"
             />
-            <Container className="relative max-w-[1440px]">
+            <Container className="relative">
               <div className="grid grid-cols-4 gap-8 xl:gap-10">
                 {PROCESS_STEPS.map((step, idx) => {
                   const isActive = idx === activeIndex;
@@ -257,7 +257,7 @@ export function Process() {
             </Container>
           </div>
 
-          <Container className="mt-8 max-w-[1440px]">
+          <Container className="mt-8">
             <div className="grid grid-cols-4 gap-8 xl:gap-10">
               {PROCESS_STEPS.map((step, idx) => {
                 const isActive = idx === activeIndex;
@@ -312,7 +312,7 @@ export function Process() {
               aria-hidden="true"
               className="pointer-events-none absolute inset-x-0 top-1/2 h-px -translate-y-1/2 bg-white/20"
             />
-            <Container className="relative max-w-[1440px]">
+            <Container className="relative">
               <div
                 role="tablist"
                 aria-label="Our Process Stages"
@@ -347,8 +347,8 @@ export function Process() {
             </Container>
           </div>
 
-          <Container className="mt-8 max-w-[1440px]">
-            <div className="relative min-h-[180px] sm:min-h-[160px]">
+          <Container className="mt-8">
+            <div className="grid grid-cols-1 [&>*]:col-start-1 [&>*]:row-start-1">
               {PROCESS_STEPS.map((step, idx) => {
                 const isActive = idx === activeIndex;
                 return (
@@ -364,16 +364,16 @@ export function Process() {
                       "border-l-2 border-moss pl-4 text-left transition-[transform,opacity] duration-500 motion-reduce:transition-none",
                       isActive
                         ? "relative z-10 opacity-100"
-                        : "pointer-events-none absolute inset-0 z-0 opacity-0",
+                        : "pointer-events-none z-0 opacity-0",
                     )}
                   >
-                    <h3 className="font-serif text-[clamp(1.5rem,3.6vw,1.875rem)] font-normal text-white">
+                    <h3 className="font-serif text-card-title text-white">
                       {step.title}
                     </h3>
-                    <p className="mt-1.5 text-[11px] uppercase tracking-[0.2em] text-moss">
+                    <p className="text-eyebrow mt-1.5 text-moss">
                       {step.tagline}
                     </p>
-                    <p className="mt-3.5 text-[15px] leading-relaxed text-chalk/90">
+                    <p className="text-body mt-3.5 max-w-[50ch] text-chalk/90">
                       {step.description}
                     </p>
                   </article>

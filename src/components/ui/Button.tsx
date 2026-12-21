@@ -37,7 +37,7 @@ const VARIANT_CLASSES: Record<ButtonVariant, string> = {
 };
 
 const BASE_CLASSES =
-  "group inline-flex items-center justify-center gap-3 rounded-md px-6 py-3.5 text-xs font-medium uppercase tracking-[0.2em] transition-colors duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-botanical cursor-pointer";
+  "group inline-flex min-h-[44px] items-center justify-center gap-3 rounded-md px-6 py-3 font-sans text-[length:var(--text-button)] font-semibold uppercase tracking-[0.2em] transition-colors duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-botanical cursor-pointer";
 
 export function Button(props: ButtonProps) {
   const {
